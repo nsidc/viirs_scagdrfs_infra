@@ -86,17 +86,13 @@ VJ109GA:
   platform_vocabulary: "NASA Global Change Master Directory (GCMD) Earth Science Keywords, Version 23.8"
   instrument_vocabulary: "NASA Global Change Master Directory (GCMD) Earth Science Keywords, Version 23.8"
   summary: >
-    The VIIRS Snow Covered Area and Grain-size (VIIRS SCAG) and VIIRS Dust Radiative Forcing in Snow
-    (VIIRS DRFS) data are derived from near real-time VIIRS/JPSS-1 surface reflectance data (VJ109GA_NRT)
-    and include the following parameters: snow fraction, snow grain size (from the SCAG algorithm),
-    vegetation fraction, rock fraction, ice fraction, shade fraction, snow darkening, radiative forcing,
-    and optical snow grain size (from the DRFS algorithm).
+    The VIIRS Snow Covered Area and Grain-size (VIIRS SCAG) and VIIRS Dust Radiative Forcing in Snow (VIIRS DRFS) low latency data are derived from near real-time VIIRS/JPSS-1 surface reflectance data (VJ109GA_NRT) and include the following parameters: snow fraction, snow grain size (from the SCAG algorithm), vegetation fraction, rock fraction, ice fraction, shade fraction, snow darkening, radiative forcing, and optical snow grain size (from the DRFS algorithm).
   comment: >
     This data is based on the VIIRS Snow Covered Area and Grain-size (VIIRS SCAG) and VIIRS Dust
     Radiative Forcing in Snow (VIIRS DRFS) data sets, adapted from the MODIS equivalents originally
     produced by the NASA Jet Propulsion Laboratory (JPL).
   citation: >
-    Rittger, K., J.S. Stewart, R. Marowitz, D.J.Scott, T.H. Painter, A.B. Burgess (2026). Near Real-Time VIIRS L3 Global Daily 500m SIN Grid Snow Cover, Grain Size, and Dust Radiative Forcing, Version 1 [Data Set]. Boulder, Colorado USA. NASA National Snow and Ice Data Center Distributed Active Archive Center. https://doi.org/10.5067/1M2W6PZRN4VD. [Data Accessed].
+    Rittger, K., J.S. Stewart, R. Marowitz, D.J.Scott, T.H. Painter, A.B. Burgess (2026). VIIRS L3 Global Daily 500m SIN Grid Snow Cover, Grain Size, and Dust Radiative Forcing Low    Latency, Version 1 [Data Set]. Boulder, Colorado USA. NASA National Snow and Ice Data Center Distributed Active Archive Center. https://doi.org/10.5067/1M2W6PZRN4VD. [Data Accessed].
   contributor_name: >-
     Karl Rittger, J. Scott Stewart, Robyn Marowitz, Donna J. Scott, Jessica Calme, Hannah Wilcox
   contributor_role: >-
@@ -106,4 +102,4 @@ VJ109GA:
   source_id: "VJ109GANRT02"
   tif_source_id: "VJ109GANRT02"
   nc_filename_version: "V01.0"
-  software_version_id: "0.0.1"
+  software_version_id: "1.0.0"
