@@ -13,7 +13,7 @@ PETALIB_STAGING_DIR = Path(f"{PETALIB_DIR}/scagdrfs/staging")
 # DRFS_COMPONENT_DIR = PETALIB_DIR / "viirsscgdrf_ancillary_v0"
 DRFS_COMPONENT_DIR = PETALIB_DIR / "viirsscgdrf_ancillary_v1"
 WATER_MASK_DIR = DRFS_COMPONENT_DIR / "waterpercentage"
-TRANSFER_DIR = Path("/pl/active/DAAC-data-transfer/metgenc/vj1scgdrf_nrt/data")
+TRANSFER_DIR = Path("/pl/active/DAAC-data-transfer/metgenc/vj1scgdrf_ll/data")
 
 
 # ── Product dirs ────────────────────────────────────────────────────────----─
